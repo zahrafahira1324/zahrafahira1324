@@ -33,6 +33,16 @@ More experiments: [ai-scraping-anything](https://github.com/zahrafahira1324/ai-s
 
 <br />
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
+    <img alt="Animated AI Automation Pipeline: Ingest, Orchestrate, Reason, Ship" src="./assets/pipeline-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
 ### Stack
 
 <p>
@@ -56,10 +66,7 @@ More experiments: [ai-scraping-anything](https://github.com/zahrafahira1324/ai-s
   <img src="https://img.shields.io/badge/Three.js-18181f?style=flat-square&logo=threedotjs&logoColor=b2ff66" alt="Three.js" />
 </p>
 
-<!--
 ### Activity
-
-Uncomment after pushing this repo and running the "Generate Contribution Snake" workflow once:
 
 <div align="center">
   <picture>
@@ -68,7 +75,6 @@ Uncomment after pushing this repo and running the "Generate Contribution Snake" 
     <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/zahrafahira1324/zahrafahira1324/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
--->
 
 <br />
 
