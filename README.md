@@ -78,6 +78,16 @@ More experiments: [ai-scraping-anything](https://github.com/zahrafahira1324/ai-s
 
 <br />
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/magic-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/magic-light.svg" />
+    <img alt="Harry Potter inspired animation — I solemnly swear I am up to no manual work" src="./assets/magic-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 <div align="center">

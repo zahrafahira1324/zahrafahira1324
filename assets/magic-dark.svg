@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="132" viewBox="0 0 920 132" fill="none" role="img" aria-label="Harry Potter inspired animation — I solemnly swear I am up to no manual work">
+  <defs>
+    <radialGradient id="snitchGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff66b2" stop-opacity="0.6"/>
+      <stop offset="55%" stop-color="#b2ff66" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d0d11" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wandGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b2ff66" stop-opacity="0.7"/>
+      <stop offset="45%" stop-color="#ff66b2" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0d0d11" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cardMist" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#ff66b2" stop-opacity="0.11"/>
+      <stop offset="65%" stop-color="#66b2ff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d0d11" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="hpClip">
+      <rect x="1" y="1" width="918" height="130" rx="11.5"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .spell1 { animation: s1 7.2s ease-in-out infinite; }
+      .spell2 { animation: s2 7.2s ease-in-out infinite; }
+      .spell3 { animation: s3 7.2s ease-in-out infinite; }
+      @keyframes s1 {
+        0%, 28% { opacity: 1; }
+        33%, 95% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes s2 {
+        0%, 28% { opacity: 0; }
+        33%, 61% { opacity: 1; }
+        66%, 100% { opacity: 0; }
+      }
+      @keyframes s3 {
+        0%, 61% { opacity: 0; }
+        66%, 95% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+
+      .wingL {
+        transform-box: fill-box;
+        transform-origin: right center;
+        animation: flapL 0.14s ease-in-out infinite alternate;
+      }
+      .wingR {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: flapR 0.14s ease-in-out infinite alternate;
+      }
+      @keyframes flapL {
+        from { transform: rotate(-28deg) scaleY(0.8); }
+        to { transform: rotate(22deg) scaleY(1.1); }
+      }
+      @keyframes flapR {
+        from { transform: rotate(28deg) scaleY(0.8); }
+        to { transform: rotate(-22deg) scaleY(1.1); }
+      }
+
+      .wand {
+        transform-box: fill-box;
+        transform-origin: 20% 85%;
+        animation: wave 2.8s ease-in-out infinite;
+      }
+      @keyframes wave {
+        0%, 100% { transform: rotate(-6deg); }
+        50% { transform: rotate(10deg); }
+      }
+
+      .tw1 { animation: tw 1.9s ease-in-out infinite; }
+      .tw2 { animation: tw 2.4s ease-in-out infinite 0.5s; }
+      .tw3 { animation: tw 1.6s ease-in-out infinite 0.9s; }
+      .tw4 { animation: tw 2.7s ease-in-out infinite 0.25s; }
+      @keyframes tw {
+        0%, 100% { opacity: 0.2; transform: scale(0.7); }
+        50% { opacity: 1; transform: scale(1.15); }
+      }
+      .star-box {
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+
+      .glasses-bob {
+        animation: bob 3.2s ease-in-out infinite;
+      }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="0.5" y="0.5" width="919" height="131" rx="12" fill="#0d0d11" stroke="#262634"/>
+  <g clip-path="url(#hpClip)">
+    <rect x="1" y="1" width="918" height="130" fill="url(#cardMist)"/>
+
+    <!-- Tiny background night stars -->
+    <circle cx="490" cy="28" r="1.2" fill="#f5f5f7" opacity="0.45">
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="2.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="570" cy="96" r="1.3" fill="#66b2ff" opacity="0.65">
+      <animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="655" cy="24" r="1.4" fill="#ff66b2" opacity="0.7">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="725" cy="108" r="1.1" fill="#b2ff66" opacity="0.65">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="842" cy="30" r="1.2" fill="#f5f5f7" opacity="0.5">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="888" cy="98" r="1.3" fill="#ff66b2" opacity="0.55">
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Dotted curved flight path behind the Snitch -->
+    <path d="M 565 76 C 620 28, 690 112, 745 54 C 795 14, 840 100, 884 56"
+          stroke="#ff66b2" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="4 6" fill="none"/>
+  </g>
+
+  <!-- Top meta line -->
+  <text x="28" y="26" class="mono" font-size="9.8" letter-spacing="1.4" fill="#77778e">
+    EASTER EGG <tspan fill="#ff66b2">//</tspan> HOGWARTS.DEV
+  </text>
+
+  <!-- Cycling Spell Badge (top-right) -->
+  <g transform="translate(708, 13)">
+    <rect width="184" height="22" rx="11" fill="#16161f" stroke="#2d2d3d"/>
+    <text x="92" y="14.5" text-anchor="middle" class="mono spell1" font-size="9.8" font-weight="700" letter-spacing="0.9" fill="#ff66b2">✦ ACCIO DATA</text>
+    <text x="92" y="14.5" text-anchor="middle" class="mono spell2" font-size="9.8" font-weight="700" letter-spacing="0.9" fill="#b2ff66">✦ EXPECTO AUTOMATUM</text>
+    <text x="92" y="14.5" text-anchor="middle" class="mono spell3" font-size="9.8" font-weight="700" letter-spacing="0.9" fill="#66b2ff">✦ LUMOS BUGFIX</text>
+  </g>
+
+  <!-- Cute Round Glasses + Lightning Scar emblem (left) -->
+  <g transform="translate(32, 48)">
+    <g class="glasses-bob">
+      <!-- Lightning scar -->
+      <path d="M35 -4 L29 7 L34 7 L28 19" stroke="#ff66b2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <!-- Glasses -->
+      <circle cx="18" cy="36" r="14" fill="#15151d" stroke="#f5f5f7" stroke-width="2.4"/>
+      <circle cx="52" cy="36" r="14" fill="#15151d" stroke="#f5f5f7" stroke-width="2.4"/>
+      <!-- Tiny lens shine -->
+      <path d="M11 31 Q14 27 19 27" stroke="#66b2ff" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+      <path d="M45 31 Q48 27 53 27" stroke="#ff66b2" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+      <!-- Bridge -->
+      <path d="M32 36 Q35 32 38 36" stroke="#f5f5f7" stroke-width="2.2" fill="none"/>
+      <!-- Cute sparkle next to scar -->
+      <path class="star-box tw1" d="M58 6 L60 12 L66 14 L60 16 L58 22 L56 16 L50 14 L56 12 Z" fill="#b2ff66"/>
+    </g>
+  </g>
+
+  <!-- Cheeky Harry Potter × Dev quote -->
+  <text x="126" y="76" class="mono" font-size="13.5" font-weight="600" fill="#f0f0f6">
+    "I solemnly swear I am up to no <tspan fill="#ff66b2">manual work</tspan>."
+  </text>
+  <text x="126" y="98" class="mono" font-size="10.8" fill="#828298">
+    <tspan fill="#b2ff66">→</tspan> mischief managed. workflow deployed.
+  </text>
+
+  <!-- Animated Magic Wand (bottom right-mid) casting sparkles -->
+  <g transform="translate(492, 54)">
+    <g class="wand">
+      <!-- Wand stick -->
+      <line x1="0" y1="44" x2="36" y2="10" stroke="#e8e8f2" stroke-width="4" stroke-linecap="round"/>
+      <line x1="0" y1="44" x2="13" y2="31.5" stroke="#ff66b2" stroke-width="4.4" stroke-linecap="round"/>
+      <!-- Tip glow -->
+      <circle cx="38" cy="8" r="14" fill="url(#wandGlow)">
+        <animate attributeName="r" values="10;18;10" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <path class="star-box tw3" d="M38 1 L39.8 6.2 L45 8 L39.8 9.8 L38 15 L36.2 9.8 L31 8 L36.2 6.2 Z" fill="#b2ff66"/>
+      <path class="star-box tw2" d="M51 -4 L52.2 -0.5 L55.8 0.8 L52.2 2 L51 5.5 L49.8 2 L46.2 0.8 L49.8 -0.5 Z" fill="#ff66b2"/>
+      <path class="star-box tw4" d="M49 16 L50 18.8 L52.8 19.8 L50 20.8 L49 23.6 L48 20.8 L45.2 19.8 L48 18.8 Z" fill="#66b2ff"/>
+    </g>
+  </g>
+
+  <!-- Flying Cute Golden-Pink Snitch along smooth curved path -->
+  <g>
+    <animateMotion dur="5.4s" repeatCount="indefinite"
+      path="M 615 74 C 665 30, 720 104, 775 56 C 815 24, 855 96, 880 58 C 850 38, 795 96, 735 56 C 680 22, 645 96, 615 74 Z"/>
+
+    <!-- Soft trailing halo -->
+    <circle cx="0" cy="0" r="22" fill="url(#snitchGlow)"/>
+
+    <!-- Rapidly flapping wings -->
+    <path class="wingL" d="M-7 0 C-18 -14, -30 -12, -32 -4 C-24 -3, -15 0, -7 2 Z" fill="#f5f5f7" fill-opacity="0.88" stroke="#ff66b2" stroke-width="0.9"/>
+    <path class="wingR" d="M7 0 C18 -14, 30 -12, 32 -4 C24 -3, 15 0, 7 2 Z" fill="#f5f5f7" fill-opacity="0.88" stroke="#66b2ff" stroke-width="0.9"/>
+
+    <!-- Snitch body (pink-gold stylized to match palette) -->
+    <circle cx="0" cy="0" r="8.5" fill="#ff66b2" stroke="#fff3f9" stroke-width="1.3"/>
+    <path d="M-5.5 -2.5 Q0 -6.5 5.5 -2.5" stroke="#fff3f9" stroke-width="1" fill="none" opacity="0.75"/>
+    <circle cx="-2.8" cy="-2.2" r="1.4" fill="#ffffff"/>
+    <!-- Cute tiny blush / smile details -->
+    <circle cx="3.2" cy="1.8" r="1" fill="#b2ff66" opacity="0.9"/>
+  </g>
+</svg>
